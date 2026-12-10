@@ -1,0 +1,182 @@
+# Week 1: Downloading and Installing VirtualBox and Kali Linux
+
+ Project Overview
+
+As part of my cybersecurity and ethical hacking learning journey, this project documents the process of downloading, installing, and configuring **Oracle VirtualBox** and **Kali Linux**.
+
+The purpose of this exercise is to build a virtual cybersecurity laboratory where I can safely practise Linux commands, networking, vulnerability assessment, penetration testing, and other ethical hacking techniques.
+
+Oracle VirtualBox provides a virtual environment that allows me to run Kali Linux on my existing computer without replacing my Windows operating system.
+
+Objectives
+
+The main objectives of this practical exercise are to:
+
+- Download and install Oracle VirtualBox.
+- Download the Kali Linux operating system.
+- Create and configure a Kali Linux virtual machine.
+- Allocate appropriate memory, storage, and system resources.
+- Install and launch Kali Linux successfully.
+- Become familiar with the Kali Linux desktop environment.
+- Establish a foundation for future cybersecurity and penetration testing labs.
+
+ Tools and Technologies Used
+
+| Tool | Purpose |
+|---|---|
+| Oracle VirtualBox | Virtualization software for running virtual machines. |
+| Kali Linux | Linux distribution designed for cybersecurity and penetration testing. |
+| Windows OS | Host operating system running VirtualBox. |
+| Computer hardware | Provides the resources required to run the virtual machine. |
+
+Downloading the Required Software
+
+Step 1: Download Oracle VirtualBox
+
+I visited the official Oracle VirtualBox website to download the virtualization software.
+
+Official download link: https://www.virtualbox.org/wiki/Downloads
+
+I selected the appropriate Windows host installer and downloaded the installation file.
+
+Step 2: Install Oracle VirtualBox
+
+After downloading VirtualBox, I performed the following steps:
+
+1. Located the downloaded installation file.
+2. Double-clicked the installer to begin installation.
+3. Followed the installation wizard.
+4. Reviewed the installation options and proceeded with the default settings.
+5. Accepted the required installation prompts.
+6. Completed the installation process.
+7. Launched Oracle VirtualBox to confirm that it was installed successfully.
+
+Screenshot: Add a screenshot showing the VirtualBox installation or main interface.
+
+Step 3: Download Kali Linux
+
+Next, I visited the official Kali Linux website to download the operating system.
+
+Official download link: https://www.kali.org/get-kali/
+
+I selected the appropriate Kali Linux image for my VirtualBox environment.
+
+Kali Linux provides several preconfigured cybersecurity tools used for penetration testing, digital forensics, network analysis, and security research.
+
+**Screenshot:** Add a screenshot showing the Kali Linux download page or downloaded installation file.
+
+Creating the Kali Linux Virtual Machine
+
+After installing VirtualBox and downloading Kali Linux, I proceeded to create a virtual machine.
+
+The following steps were performed:
+
+1. Opened Oracle VirtualBox.
+2. Selected the option to create a new virtual machine.
+3. Entered Kali Linux as the virtual machine name.
+4. Selected the appropriate operating system type and version.
+5. Allocated memory (RAM) to the virtual machine.
+6. Configured the virtual hard disk and storage capacity.
+7. Completed the virtual machine configuration.
+
+
+
+ Installing and Configuring Kali Linux
+
+After creating the virtual machine, I proceeded with the Kali Linux installation.
+
+1. Selected the Kali Linux virtual machine.
+2. Started the virtual machine.
+3. Booted using the downloaded Kali Linux installation image.
+4. Followed the installation instructions displayed on the screen.
+5. Selected the appropriate language, location, and keyboard layout.
+6. Configured the user account and password.
+7. Completed the disk installation and system configuration.
+8. Allowed the installation process to finish.
+9. Restarted the virtual machine when prompted.
+10. Logged into Kali Linux to verify that the installation was successful.
+
+
+
+  Testing and Verification
+
+After completing the installation, I launched Kali Linux and performed basic checks to confirm that the virtual machine was working correctly.
+
+Some basic commands I used or can use to verify the system include:
+
+**Check the current username:**
+
+```bash
+whoami
+```
+
+**Check the operating system information:**
+
+```bash
+cat /etc/os-release
+```
+
+**Check the system IP address:**
+
+```bash
+ip addr
+```
+
+**Check available disk space:**
+
+```bash
+df -h
+```
+
+These commands help verify the user account, operating system, network interfaces, and available storage.
+
+ Security Considerations
+
+Since Kali Linux is being used for ethical hacking and cybersecurity practice, I will observe the following security principles:
+
+- Only perform penetration testing on systems I own or have explicit permission to test.
+- Use isolated virtual lab environments when practising potentially risky security activities.
+- Keep the operating system and security tools updated.
+- Avoid downloading installation files from unofficial websites.
+- Use strong passwords for virtual machine accounts.
+- Take virtual machine snapshots before performing major laboratory experiments.
+
+ Challenges Encountered
+
+During the installation and configuration process, some challenges i faced was
+
+- Allocating sufficient RAM and storage to the virtual machine.
+- Configuring the virtual machine's network settings.
+- Booting Kali Linux from the downloaded installation image.
+- Understanding VirtualBox settings and virtual hardware configuration.
+
+
+
+  Learning Outcomes
+
+By completing this practical exercise, I gained experience in:
+
+- Understanding virtualization technology.
+- Installing and configuring Oracle VirtualBox.
+- Downloading and installing Kali Linux.
+- Creating and managing virtual machines.
+- Understanding the basic Kali Linux environment.
+- Preparing a virtual laboratory for ethical hacking and penetration testing.
+
+Conclusion
+
+Successfully setting up VirtualBox and Kali Linux is an important first step in my cybersecurity learning journey.
+
+This virtual laboratory will serve as my practical environment for learning Linux, networking, vulnerability assessment, penetration testing, and incident response.
+
+This project represents the beginning of my hands-on cybersecurity training, and I look forward to documenting my progress, practical exercises, challenges, and achievements in subsequent weeks.
+
+---
+
+**Project:** Cybersecurity and Ethical Hacking Lab
+
+**Week:** 1
+
+**Focus:** VirtualBox Installation and Kali Linux Setup
+
+**Status:** Completed 
